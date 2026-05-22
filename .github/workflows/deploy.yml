@@ -1,0 +1,28 @@
+name: Build & Deploy
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install markdown
+        run: sudo apt-get update && sudo apt-get install -y python3-markdown
+      - name: Build site
+        run: |
+          python3 scripts/build_site.py
+          python3 scripts/fix_paths.py
+          python3 scripts/add_google_analytics.py
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: docs
+          force_orphan: true
