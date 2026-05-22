@@ -1,0 +1,17 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtualenv
+venv/
+.env
+
+# Build artifacts
+site/public/
+
+# OS files
+.DS_Store
+Thumbs.db

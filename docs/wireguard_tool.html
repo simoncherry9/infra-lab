@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración automática de WireGuard en VPS (Ubuntu/Debian)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="topnav">
+        <a href="index.html">Inicio</a>
+        <a href="index.html">Artículos</a>
+    </nav>
+    <main class="content">
+        <h1>Configuración automática de WireGuard en VPS (Ubuntu/Debian)</h1>
+<h2>¿Por qué WireGuard?</h2>
+<p>WireGuard es una VPN moderna, ligera y fácil de auditar. Ideal para conexiones seguras entre servidores, homelabs y dispositivos móviles.</p>
+<h2>Descarga el script</h2>
+<p>A continuación tienes un script listo para ejecutar en tu VPS que instala WireGuard, genera claves, configura el servidor y crea un cliente con QR para escanear en tu móvil.</p>
+<div class="codehilite"><pre><span></span><code>curl<span class="w"> </span>-L<span class="w"> </span>https://raw.githubusercontent.com/your-repo/affiliate_income/main/tools/wireguard_setup.sh<span class="w"> </span>-o<span class="w"> </span>wireguard_setup.sh
+chmod<span class="w"> </span>+x<span class="w"> </span>wireguard_setup.sh
+sudo<span class="w"> </span>./wireguard_setup.sh<span class="w"> </span>&lt;TU_IP_PUBLICA&gt;<span class="w"> </span>&lt;NOMBRE_CLIENTE&gt;
+</code></pre></div>
+
+<blockquote>
+<p><strong>Importante</strong>: reemplaza <code>&lt;TU_IP_PUBLICA&gt;</code> por la IP pública de tu servidor y <code>&lt;NOMBRE_CLIENTE&gt;</code> por un nombre descriptivo (ej. <code>laptop</code>).</p>
+</blockquote>
+<h2>Cómo funciona</h2>
+<ul>
+<li>Instala <code>wireguard</code> y <code>qrencode</code>.</li>
+<li>Genera claves privadas/públicas para servidor y cliente.</li>
+<li>Configura <code>wg0.conf</code> con NAT y reenvío de IP.</li>
+<li>Crea un archivo de configuración para el cliente y muestra un código QR para importarlo rápidamente en aplicaciones móviles como <strong>WireGuard</strong>.</li>
+</ul>
+<h2>Enlace afiliado recomendado</h2>
+<p>Si necesitas VPS con buen ancho de banda y precios competitivos, considera <strong><a href="https://www.vultr.com/?ref=YOUR_AFFILIATE_ID">Vultr</a></strong> (afiliado). Usa el enlace para obtener créditos al crear tu cuenta.</p>
+<hr />
+<p><em>Este recurso se actualizará cuando se detecten mejoras o se añadan nuevas opciones de configuración.</em></p>
+    </main>
+    <footer class="footer">
+        <p>© 2026 Affiliate Income Project</p>
+    </footer>
+</body>
+</html>

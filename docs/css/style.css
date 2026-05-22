@@ -1,0 +1,7 @@
+/* style.css – diseño minimalista y oscuro */
+body {font-family: Arial, Helvetica, sans-serif; background:#1e1e1e; color:#e0e0e0; margin:0; padding:0; line-height:1.6;}
+.topnav {background:#111; padding:0.5rem; text-align:center;}
+.topnav a {color:#9ad; margin:0 1rem; text-decoration:none; font-weight:bold;}
+.topnav a:hover {color:#fff;}
+.content {max-width:800px; margin:auto; padding:1rem;}
+footer {background:#111; color:#777; text-align:center; padding:0.5rem; position:fixed; bottom:0; width:100%;}
